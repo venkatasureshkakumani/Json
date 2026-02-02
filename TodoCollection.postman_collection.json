@@ -1,0 +1,47 @@
+{
+  "info": {
+    "_postman_id": "0eb2245b-c3c9-4a1a-96e1-2a163e7514bd",
+    "name": "TodoCollection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47154564",
+    "_collection_link": "https://go.postman.co/collection/47154564-0eb2245b-c3c9-4a1a-96e1-2a163e7514bd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Todo",
+      "item": []
+    },
+    {
+      "name": "http://localhost:7000/todolist/api/v1/user/add-list",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n    \"taskName\":\"Design Doc\",\r\n    \"description\":\"Write1\",\r\n    \"startDate\":\"2026-01-20T09:00:00Z\",\r\n    \"endDate\":\"2026-01-21T09:00:00Z\",\r\n    \"status\":0,\r\n    \"totalEffort\":8,\r\n    \"memberId\":\"EMP1001\"\r\n }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:7000/todolist/api/v1/user/add-list",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7000",
+          "path": [
+            "todolist",
+            "api",
+            "v1",
+            "user",
+            "add-list"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
